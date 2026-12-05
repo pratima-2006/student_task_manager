@@ -4,11 +4,11 @@ def get_database_connection():
 
     connection = mysql.connector.connect(
 
-        host ="localhost",
-        user = "root",
-        password = "admin",
+       host ="gateway01.ap-southeast-1.prod.aws.tidbcloud.com",
+        user = "3kYgt8QFJ5LFxLd.root",
+        password = "er5vuXOJVvirHFht",
         database = "student_task_manager",
-        port = 3307
+        port = 4000
     )
 
     return connection 
